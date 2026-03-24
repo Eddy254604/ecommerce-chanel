@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "250516615358",
+    "project_id": "ecommercemobileapp-28f4d",
+    "storage_bucket": "ecommercemobileapp-28f4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250516615358:android:77bf2df69439eb7af86eef",
+        "android_client_info": {
+          "package_name": "com.eddy.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDKTKqnA1RLBD6orvacCE6Kb2pcA51LLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250516615358:android:2fffd1a80ff885ddf86eef",
+        "android_client_info": {
+          "package_name": "com.machira.mshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDKTKqnA1RLBD6orvacCE6Kb2pcA51LLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
